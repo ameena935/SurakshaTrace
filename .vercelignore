@@ -1,0 +1,45 @@
+# Python environments and caches
+.venv/
+venv/
+env/
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Heavy ML model weights and artifacts
+*.pt
+*.pth
+*.onnx
+*.h5
+*.safetensors
+*.ckpt
+*.bin
+
+# Backend & non-frontend directories (backend is deployed on a container host)
+backend/
+data/
+tests/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node build outputs & local modules
+node_modules/
+**/node_modules/
+frontend/dist/
+.vite/
+.vite-temp/
+
+# Logs and OS files
+*.log
+logs/
+.DS_Store
+Thumbs.db
+Desktop.ini
