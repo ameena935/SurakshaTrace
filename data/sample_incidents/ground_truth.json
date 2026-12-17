@@ -1,0 +1,116 @@
+{
+  "incident1": {
+    "file": "data/sample_incidents/incident1.txt",
+    "title": "SPAD at Home Signal (Unauthorized Passing)",
+    "steps": [
+      {
+        "step_number": 1,
+        "timestamp": "06:12 hrs",
+        "expected_rule_id": "3.83",
+        "expected_page": 119,
+        "expected_status": "Compliant",
+        "chunk_index": 131
+      },
+      {
+        "step_number": 2,
+        "timestamp": "06:15 hrs",
+        "expected_rule_id": "3.80",
+        "expected_page": 118,
+        "expected_status": "Critical Violation",
+        "chunk_index": 127
+      },
+      {
+        "step_number": 3,
+        "timestamp": "06:18 hrs",
+        "expected_rule_id": "3.82",
+        "expected_page": 119,
+        "expected_status": "Critical Violation",
+        "chunk_index": 129
+      },
+      {
+        "step_number": 4,
+        "timestamp": "06:22 hrs",
+        "expected_rule_id": "",
+        "expected_page": null,
+        "expected_status": "No Governing SOP",
+        "chunk_index": null
+      }
+    ]
+  },
+  "incident2": {
+    "file": "data/sample_incidents/incident2.txt",
+    "title": "Defective Stop Signal & Point Verification",
+    "steps": [
+      {
+        "step_number": 1,
+        "timestamp": "14:05 hrs",
+        "expected_rule_id": "3.68",
+        "expected_page": 107,
+        "expected_status": "Procedural Warning",
+        "chunk_index": 108
+      },
+      {
+        "step_number": 2,
+        "timestamp": "14:12 hrs",
+        "expected_rule_id": "3.38",
+        "expected_page": 79,
+        "expected_status": "Critical Violation",
+        "chunk_index": 56
+      },
+      {
+        "step_number": 3,
+        "timestamp": "14:20 hrs",
+        "expected_rule_id": "3.70",
+        "expected_page": 110,
+        "expected_status": "Critical Violation",
+        "chunk_index": 111
+      },
+      {
+        "step_number": 4,
+        "timestamp": "14:25 hrs",
+        "expected_rule_id": "",
+        "expected_page": null,
+        "expected_status": "No Governing SOP",
+        "chunk_index": null
+      }
+    ]
+  },
+  "incident3": {
+    "file": "data/sample_incidents/incident3.txt",
+    "title": "Shunting & Calling-On Signal Violation",
+    "steps": [
+      {
+        "step_number": 1,
+        "timestamp": "21:10 hrs",
+        "expected_rule_id": "3.46",
+        "expected_page": 83,
+        "expected_status": "Critical Violation",
+        "chunk_index": 67
+      },
+      {
+        "step_number": 2,
+        "timestamp": "21:22 hrs",
+        "expected_rule_id": "3.45",
+        "expected_page": 83,
+        "expected_status": "Critical Violation",
+        "chunk_index": 66
+      },
+      {
+        "step_number": 3,
+        "timestamp": "21:30 hrs",
+        "expected_rule_id": "SR 3.14.1",
+        "expected_page": 63,
+        "expected_status": "Critical Violation",
+        "chunk_index": 19
+      },
+      {
+        "step_number": 4,
+        "timestamp": "21:35 hrs",
+        "expected_rule_id": "",
+        "expected_page": null,
+        "expected_status": "No Governing SOP",
+        "chunk_index": null
+      }
+    ]
+  }
+}
